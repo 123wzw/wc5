@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>弹射解谜 - Catapult Puzzle</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="app">
+    <header class="game-header">
+      <h1>🎯 弹射解谜</h1>
+      <div class="game-info">
+        <span id="level-name">关卡 1</span>
+        <span id="shots-count">发射次数: 0</span>
+        <button id="reset-btn" class="btn">🔄 重置</button>
+        <button id="save-btn" class="btn">💾 保存进度</button>
+        <button id="next-btn" class="btn">➡️ 下一关</button>
+      </div>
+    </header>
+
+    <div class="canvas-wrapper">
+      <canvas id="game-canvas" width="960" height="600"></canvas>
+      <div id="overlay" class="overlay hidden">
+        <div class="overlay-content">
+          <h2 id="overlay-title">🎉 过关！</h2>
+          <p id="overlay-message">使用了 0 次发射</p>
+          <button id="overlay-btn" class="btn btn-primary">继续</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="controls-panel">
+      <div class="control-group">
+        <label>选择关卡:</label>
+        <select id="level-select"></select>
+        <label class="file-label">
+          <input type="file" id="level-file" accept=".json" />
+          📂 导入自定义关卡
+        </label>
+      </div>
+      <div class="legend">
+        <span class="legend-item"><span class="color-box ball"></span>玩家球</span>
+        <span class="legend-item"><span class="color-box red"></span>爆炸方块</span>
+        <span class="legend-item"><span class="color-box blue"></span>磁吸方块</span>
+        <span class="legend-item"><span class="color-box green"></span>普通方块</span>
+        <span class="legend-item"><span class="color-box spring"></span>弹簧</span>
+        <span class="legend-item"><span class="color-box portal-entry"></span>传送入口</span>
+        <span class="legend-item"><span class="color-box portal-exit"></span>传送出口</span>
+        <span class="legend-item"><span class="color-box goal"></span>目标点</span>
+      </div>
+      <div class="instructions">
+        <p>💡 <strong>操作:</strong> 鼠标拖动球体瞄准，松开发射。按住 <kbd>↑</kbd> / <kbd>W</kbd> 键附加<strong>上抛弧度</strong>，轨迹更高更远！</p>
+        <p>🌀 <strong>传送门:</strong> 飞入紫色入口，会从绿色出口飞出，保持原有速度方向。</p>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="dist/main.js"></script>
+</body>
+</html>

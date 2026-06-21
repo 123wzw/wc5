@@ -1,0 +1,23 @@
+{
+  "name": "示例关卡 - 导入测试",
+  "width": 960,
+  "height": 600,
+  "ballStart": { "x": 80, "y": 500 },
+  "goal": { "x": 880, "y": 120, "radius": 30 },
+  "blocks": [
+    { "x": 300, "y": 450, "width": 70, "height": 70, "type": "green" },
+    { "x": 420, "y": 380, "width": 70, "height": 70, "type": "red" },
+    { "x": 540, "y": 310, "width": 70, "height": 70, "type": "blue" },
+    { "x": 680, "y": 240, "width": 70, "height": 70, "type": "green" },
+    { "x": 800, "y": 170, "width": 70, "height": 40, "type": "green" }
+  ],
+  "springs": [
+    { "x": 200, "y": 570, "width": 60, "height": 20, "power": 18 },
+    { "x": 600, "y": 570, "width": 60, "height": 20, "power": 20 }
+  ],
+  "portals": [
+    { "x": 750, "y": 300, "radius": 26, "type": "entry" },
+    { "x": 150, "y": 200, "radius": 26, "type": "exit" }
+  ],
+  "maxShots": 8
+}

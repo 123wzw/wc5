@@ -1,0 +1,18 @@
+{
+  "name": "catapult-puzzle-game",
+  "version": "1.0.0",
+  "description": "A 2.5D catapult puzzle game built with HTML5 Canvas and TypeScript",
+  "main": "dist/main.js",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch",
+    "start": "npx http-server . -p 8080 -c-1"
+  },
+  "keywords": ["canvas", "typescript", "game", "physics"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "http-server": "^14.1.1"
+  }
+}
